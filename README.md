@@ -31,6 +31,17 @@ Developer Push (GitHub)
 * **Main Endpoint (`/`):** `{"status":"success","message":"Welcome to the End-to-End AWS ECS Fargate CI/CD App!","version":"1.0.0"}`
 * **Health Check (`/health`):** `{"status":"UP"}`
 
+## Screenshots
+
+### 1. Jenkins CI/CD Pipeline Success (Build #1)
+![Jenkins Pipeline Success](Screenshot/03-jenkins-pipeline-success.png)
+
+### 2. Live Application Output (`/`)
+![Live ECS Fargate App](Screenshot/04-ecs-live-app.png)
+
+### 3. Health Check Endpoint (`/health`)
+![Health Check Output](Screenshot/05-health-check.png)
+
 ## Cleanup (Cost Control)
 ```bash
 cd terraform
