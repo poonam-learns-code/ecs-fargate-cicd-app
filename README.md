@@ -33,13 +33,19 @@ Developer Push (GitHub)
 
 ## Screenshots
 
-### 1. Jenkins CI/CD Pipeline Success (Build #1)
+### 1. Jenkins Dashboard
+![Jenkins Dashboard](Screenshot/01-jenkins-dashboard.png)
+
+### 2. SonarCloud Code Quality Analysis
+![SonarCloud Analysis](Screenshot/02-sonarcloud-analysis.png)
+
+### 3. Jenkins CI/CD Pipeline Success (Build #1)
 ![Jenkins Pipeline Success](Screenshot/03-jenkins-pipeline-success.png)
 
-### 2. Live Application Output (`/`)
+### 4. Live Application Output (`/`)
 ![Live ECS Fargate App](Screenshot/04-ecs-live-app.png)
 
-### 3. Health Check Endpoint (`/health`)
+### 5. Health Check Endpoint (`/health`)
 ![Health Check Output](Screenshot/05-health-check.png)
 
 ## Cleanup (Cost Control)
