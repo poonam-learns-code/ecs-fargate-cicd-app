@@ -12,6 +12,12 @@ Developer Push (GitHub)
        4. Push Image to Amazon ECR
        5. Force New Deployment to AWS ECS (Fargate)
   -> Application Load Balancer (ALB) -> Live API (/ & /health)
+  
+  ## Live Demo
+* **Live API (Free Mirror on Render):** [https://ecs-fargate-cicd-app.onrender.com](https://ecs-fargate-cicd-app.onrender.com)
+* **Health Check Endpoint:** [https://ecs-fargate-cicd-app.onrender.com/health](https://ecs-fargate-cicd-app.onrender.com/health)
+
+> **Note:** The AWS ECS Fargate infrastructure (ECS Cluster, Service, ALB, ECR, IAM, Security Groups) was provisioned and destroyed via Terraform (`terraform destroy`) for cost optimization. The Dockerized Node.js API is mirrored on Render's free tier for live interview demos.
 
 ## Tech Stack
 * **Cloud:** AWS (ECS Fargate, ECR, ALB, VPC, IAM, EC2)
